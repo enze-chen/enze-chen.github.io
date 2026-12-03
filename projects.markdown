@@ -14,7 +14,7 @@ Many projects below can be tailored to your specific interests.
 If you enjoy building, join me to make an impact.
 
 Below are some longer-term projects that I am thinking about, <span style="font-weight:500">open to undergraduate and graduate students.</span>
-These projects involve more extended conversations, 1+ quarters of weekly effort, and depending on the project and timing, we may be able to arrange some [compensation](https://ctl.stanford.edu/find-teaching-grants){:target="_blank"} for your efforts.
+These projects involve more extended conversations, 1+ quarters of weekly effort, and depending on the project and timing, we may be able to arrange some compensation for your efforts.
 If one of them sounds interesting to you, we can discuss it and see if it's something we can pursue together.
 _If you have your own ideas, I am also interested to know how I can support you._
 
@@ -28,10 +28,12 @@ But I am happy to chat generally about ideas with anyone!
 
 | Title | Impact | Methods | More info |
 | --- | --- | --- | --- |
-| <span style="font-weight:500">Peer instruction activities</span> | Improving engagement and learning in a core UG course, [MATSCI 142](https://explorecourses.stanford.edu/search?q=matsci142){:target="_blank"}: Quantum Mechanics. | Content development | [YouTube demo](https://www.youtube.com/watch?v=Ol3WabrXcR4){:target="_blank"} |
-| <span style="font-weight:500">Mastery learning</span> | Giving student unlimited practice and self-paced assessments in [ENGR 50](https://explorecourses.stanford.edu/search?q=engr50){:target="_blank"}: Introduction to MSE. Khan Academy for MSE. | Python scripting and content development in the [PrairieLearn platform](https://www.prairielearn.com/){:target="_blank"} | [Wikipedia page](https://en.wikipedia.org/wiki/Mastery_learning){:target="_blank"}, [PL demo](https://drive.google.com/file/d/1R8N31w72mnNCGkyTBL3NnRbgWChzRHW6/view?usp=sharing){:target="_blank"} |
-| <span style="font-weight:500">Materials informatics education</span> | Understand how students view, use, and critique AI in MSE. | Education research, Python | [Summer MI curriculum](https://enze-chen.github.io/mi-book-2022/intro.html){:target="_blank"} |
-| <span style="font-weight:500">Visual knowledge representation</span> | Insights into conceptualization, understanding, communication of ideas. Affordances and challenges. | Education research, content development |  |
+| <span style="font-weight:500">Peer instruction activities</span> | Improving engagement and learning in any core MSE course, building on our CTP efforts. | Content development | [YouTube demo](https://www.youtube.com/watch?v=Ol3WabrXcR4){:target="_blank"} |
+| <span style="font-weight:500">Mastery learning</span> | Giving student unlimited practice and self-paced assessments in [ENGR 50](https://explorecourses.stanford.edu/search?q=engr50){:target="_blank"} or another core course | Python scripting and content development in the [PrairieLearn platform](https://www.prairielearn.com/){:target="_blank"} | [Wikipedia page](https://en.wikipedia.org/wiki/Mastery_learning){:target="_blank"}, [PL demo](https://drive.google.com/file/d/1R8N31w72mnNCGkyTBL3NnRbgWChzRHW6/view?usp=sharing){:target="_blank"} |
+| <span style="font-weight:500">Visual knowledge representation</span> | Insights into conceptualization, understanding, communication of ideas. Affordances and challenges. | Education research |  |
+
+<!-- | <span style="font-weight:500">Materials informatics education</span> | Understand how students view, use, and critique AI in MSE. | Education research, Python | [Summer MI curriculum](https://enze-chen.github.io/mi-book-2022/intro.html){:target="_blank"} | -->
+
 
 
 #### Science-focused
@@ -39,10 +41,11 @@ But I am happy to chat generally about ideas with anyone!
 | Title | Impact | Methods | More info |
 | --- | --- | --- | --- |
 | <span style="font-weight:500">Grain boundary simulation tools</span> | Expand the range of systems studied to elucidate GB effects in materials | [GRIP tool](https://github.com/enze-chen/grip){:target="_blank"}, with Python, Linux shell, and atomistic simulations | [_Nat Comms_ paper](https://www.nature.com/articles/s41467-024-51330-9){:target="_blank"} |
-| <span style="font-weight:500">Segregation in advanced alloys</span> | Leverage segregation to tune material properties for strengthening, embrittlement, etc. | [GRIP tool](https://github.com/enze-chen/grip){:target="_blank"}, with Python and atomistic simulations | [_Science_ paper](https://www.science.org/doi/10.1126/science.adq4147){:target="_blank"} |
 | <span style="font-weight:500">GB database</span> | Create the largest open-source resource for GB structures to accelerate materials discovery | [GRIP tool](https://github.com/enze-chen/grip){:target="_blank"} and [MPContribs](https://next-gen.materialsproject.org/contribs){:target="_blank"}, lots of Python |  |
-| <span style="font-weight:500">Structural descriptors for GB phases</span> | Automated and robust identification of unique phases in large GB datasets | Python and descriptors like SOAP, Steinhardt, etc. |  |
 
+
+<!-- | <span style="font-weight:500">Segregation in advanced alloys</span> | Leverage segregation to tune material properties for strengthening, embrittlement, etc. | [GRIP tool](https://github.com/enze-chen/grip){:target="_blank"}, with Python and atomistic simulations | [_Science_ paper](https://www.science.org/doi/10.1126/science.adq4147){:target="_blank"} |
+| <span style="font-weight:500">Structural descriptors for GB phases</span> | Automated and robust identification of unique phases in large GB datasets | Python and descriptors like SOAP, Steinhardt, etc. |  | -->
 
 
 -------------------------------------------

@@ -11,7 +11,7 @@ This is certainly true for me, which is why I try to make myself as available as
 ### Scheduling a meeting
 
 For Stanford affiliates, the best way to meet with me is to _put some time on my calendar_!
-Except I have learned that most students have no idea what I mean when I say this, so [here's a tutorial](https://youtu.be/f_LOyRQm1pI){:target="_blank"} that illustrates what I mean.
+Except I have learned that most students have no idea what I mean when I say this, so [here's a tutorial](https://youtu.be/7Jaw1Mhar98){:target="_blank"} that illustrates what I mean.
 If I don't receive an email from you beforehand about our meeting, please put in the event description a brief message explaining what you want to talk about.
 See you soon!
 

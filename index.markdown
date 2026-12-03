@@ -42,6 +42,8 @@ Additionally, I will be teaching a second offering of [MATSCI 131](https://navig
 
 ### Recent news 📰 
 
+* 2026/12: Haven't blogged in a while, and recently I've been pondering the question, "[What matters to you, and why?]({% post_url 2026-12-03-what-matters %})"
+
 * 2026/09: In ENGR 50M this year, I am finally implementing the [PrairieLearn](https://www.prairielearn.com/){:target="_blank"} project that I started three years ago during my PhD. 
 Stay tuned for updates!
 
